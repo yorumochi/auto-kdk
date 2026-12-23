@@ -1,0 +1,14 @@
+
+if SHIELD_COLUMNSTAGGERED_RIGHT
+
+config ZMK_KEYBOARD_NAME
+    default "columnstaggered"
+
+endif
+
+if SHIELD_COLUMNSTAGGERED_LEFT || SHIELD_COLUMNSTAGGERED_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+endif
